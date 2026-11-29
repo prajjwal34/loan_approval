@@ -73,7 +73,39 @@ probabilities using the available input features.
 |---|---|
 | Final Model | Naive Bayes |
 | Accuracy | 80%+ |
-| Problem Type | Binary Classification |
+| Problem Type | Binary Classification | 
+
+### Model Performance Comparison
+
+| Evaluation Metric | Logistic Regression | KNN | Naive Bayes |
+|---|---:|---:|---:|
+| Accuracy | 86.50% | 76.00% | 86.50% |
+| Precision | 78.33% | 62.75% | 80.36% |
+| Recall | 77.05% | 52.46% | 73.77% |
+| F1-Score | 77.69% | 57.14% | 76.92% |
+
+### Confusion Matrix Comparison
+
+| Model | TN | FP | FN | TP |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 126 | 13 | 14 | 47 |
+| KNN | 120 | 19 | 29 | 32 |
+| Naive Bayes | 128 | 11 | 16 | 45 |
+
+### Final Model Selection: Naive Bayes
+
+After evaluating all three classification algorithms, Naive Bayes was selected as the final model.
+
+**Reasons for Selection:**
+
+- Achieved 86.50% accuracy.
+- Obtained the highest precision of 80.36%.
+- Recorded the lowest number of false positives (11).
+- Demonstrated competitive overall classification performance.
+
+Logistic Regression also achieved 86.50% accuracy and a slightly higher F1-score and recall. Naive Bayes was preferred based on its higher precision and lower false-positive count.
+
+The final selection reflects the project's preference for precision among the evaluated models.
 
 *Accuracy is reported as an approximate result. Refer to the model evaluation notebook for the exact score.*
 
